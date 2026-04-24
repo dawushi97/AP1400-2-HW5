@@ -1,5 +1,11 @@
 build/
 .DS_Store
+.cache/
+compile_commands.json
+
+# Personal notes
+README_CN.md
+STUDY_GUIDE.md
 
 # Prerequisites
 *.d
